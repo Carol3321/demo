@@ -13,7 +13,7 @@
   // （以前是脚本执行完、相册加载完才开始下，白白晚十几秒）。
   (function () {
     try {
-      var SIMD = new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 254, 15, 26, 11]);
+      var SIMD = new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 22, 1, 20, 0, 253, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11]);
       var simd = false;
       try { simd = WebAssembly.validate(SIMD); } catch (e) { simd = false; }
       var base = 'assets/wasm/' + (simd ? 'vision_wasm_internal' : 'vision_wasm_nosimd_internal');
@@ -506,7 +506,7 @@ h1 .emoji {
  </div>
 </div>
 
-<script type="module" src="assets/bundle.js?v=20261213b"></script>
+<script type="module" src="assets/bundle.js?v=20261213e"></script>
 <script>
 // ---------------- 手势教程 ----------------
 (() => {
